@@ -8,7 +8,11 @@ This wiki will act as a brief tutorial roadmap of upcoming notebooks and topics,
 
 Below are the next topics I currently have slatted to cover as part of my tutorial series:
 
-- KNN (K-Nearest Neighbors)
 - K Means
-- OLS Regression (Linear Regression)
 - Decision Trees 
+
+## Covered Topics
+
+- Basics of Regression (OLS)
+- Principal Component Analysis
+- KNN (K Nearest Neighbor)
